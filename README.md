@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-<a href="https://aktautouta.github.io/.github/icalamus">
+<a href="https://salidorandee.github.io/.github/icalamus-layout-software">
 <img src="https://img.shields.io/badge/GET_iCalamus-darkgreen?style=for-the-badge&logo=apple" alt="GET iCalamus">
 </a>
 </div>
